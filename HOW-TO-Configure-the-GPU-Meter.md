@@ -1,7 +1,7 @@
-##HOW TO: Configure the GPU Meter##
+## HOW TO: Configure the GPU Meter
 The GPU Meter gadget requires using the HWiNFO monitoring application. HWiNFO **must** be running in the background with the Sensors panel active. The HWiNFO plugin requires an extensive amount of configuration to successfully work with Rainmeter.
 
-###To configure HWiNFO and the GPU Meter, do the following:###
+### To configure HWiNFO and the GPU Meter, do the following:
 1. Open HWiNFO and on the main screen click the Sensors button on the toolbar. Alternatively, you can right-click the HWiNFO tray icon and select the Sensors option.
 2. At the bottom of the Sensors screen, click the **Configure Sensors** button.
 3. Change the **Scan Interval** to `1000` milliseconds and click the **Set** button.
