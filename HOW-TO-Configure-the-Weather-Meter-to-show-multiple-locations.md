@@ -1,4 +1,4 @@
-##HOW TO: Configure the Weather Meter to show multiple locations##
+## HOW TO: Configure the Weather Meter to show multiple locations
 You can easily configure your Gadgets to show the weather in multiple locations simultaneously. To do this you simply make copies of the Weather Meter folder with different names, as follows:
 1. Navigate to your Gadgets installation folder, typically `C:\Users\<username>\Documents\Rainmeter\Skins\Gadgets`.
 2. Create additional Weather Meter folders under the Gadgets folder; for example, "Weather Meter (London)", "Weather Meter (New York)".
