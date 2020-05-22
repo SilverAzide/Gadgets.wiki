@@ -1,14 +1,14 @@
-##HOW TO: Configure the GPU Meter to monitor multiple GPUs##
+## HOW TO: Configure the GPU Meter to monitor multiple GPUs
 If your computer has multiple GPUs (e.g., a dual GPU video card, SLI video cards, nVidia Optimus, AMD Enduro, etc.) you can configure and display multiple GPU Meter gadgets, such that you will have a GPU Meter for each GPU.
 
-###For systems with up to 3 GPUs (integrated and dedicated graphics cards, or 2-way SLI systems), do the following:###
+### For systems with up to 3 GPUs (integrated and dedicated graphics cards, or 2-way SLI systems), do the following:
 1. Make sure HWiNFO is configured to see your GPUs. If you have nVidia Optimus/AMD Enduro graphics, make sure the setting **Wake disabled GPUs** is checked (this is the default).
 2. From the GPU Meter, click the wrench in the upper right corner to open the GPU Meter Settings.
 3. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for up to **3** GPUs. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
 4. If you do not have a particular GPU, you can skip it or you can configure the settings for a GPU that you do have (e.g., if you do not have a GPU #0, you can record the values from GPU #1 against the GPU #0 variables).
 5. Save your settings and refresh all your Rainmeter skins. Select the GPU Meter(s) that correspond to the GPUs you want to monitor.
 
-###For systems with more than 3 GPUs (4-way SLI systems), do the following:###
+### For systems with more than 3 GPUs (4-way SLI systems), do the following:
 1. Make sure HWiNFO is configured to see your GPUs. If you have nVidia Optimus/AMD Enduro graphics, make sure the setting **Wake disabled GPUs** is checked (this is the default).
 2. Navigate to your Gadgets installation folder, typically `C:\Users\<username>\Documents\Rainmeter\Skins\Gadgets`.
 3. Locate the GPU Meter folder, and in this folder create additional subfolders; for example, `GPU #3`, `GPU #4`, etc. (Please do not rename the main GPU Meter folder, as this will break the hyperlink used in the Settings skin.)
