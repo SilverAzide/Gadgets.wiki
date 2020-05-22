@@ -4,7 +4,7 @@ The All CPU Meter gadget can be configured to display fan usage when used in con
 ### Using SpeedFan
 SpeedFan's indexes to the fan values are dependent on your system configuration. As a result, SpeedFan must be configured so that All CPU Meter will monitor the proper fan. To configure SpeedFan, do the following:
 1. Open SpeedFan and click the **Configure** button.
-2. If you have not already configured the temperatures, follow the SpeedFan instructions [here](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures.md).
+2. If you have not already configured the temperatures, follow the SpeedFan instructions [here](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures).
 3. In the SpeedFan Configuration window, select the **Fans** tab.
 4. Reorder the Fan entries by dragging the items up or down in the list, so that your CPU fan is the first item in the list (it may be difficult to tell which fan is the CPU fan; you will need to determine this yourself).
 5. Click **OK** and minimize the SpeedFan app.
