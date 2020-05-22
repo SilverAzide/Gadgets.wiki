@@ -9,6 +9,7 @@ If you need to monitor a virtual network adapter, the recommended approach is to
 7. _IMPORTANT:_ Ensure your VPN adapter or other virtual adapter is active.
 8. Click the **List my network adapters** option to display your available network interfaces. Copy the name of your virtual adapter into the **Ethernet Interface** text box. Leave all other interface text boxes blank.
 
+---
 **FAQ:**<br>
 **Q**: Why do I need to create a duplicate gadget? Can't I just monitor my virtual adapter along with all the others?<br>
 **A**: Virtual adapters are software that use a physical adapter to do their work. As a result, if you try monitoring your VPN along with your physical network connection, all your statistics will be doubled (due to being counted twice).
