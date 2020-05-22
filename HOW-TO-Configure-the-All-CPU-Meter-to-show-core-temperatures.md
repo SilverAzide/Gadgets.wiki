@@ -28,5 +28,5 @@ The HWiNFO plugin requires an extensive amount of configuration to successfully 
 8. Check the **Show Core Temperatures** option, and if needed, check the **Show Temps In °F** option.
 
 ---
-For more information on the Rainmeter plugins, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp) and [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation. Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>
+For more information on the Rainmeter plugins, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp) and [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>
 For more information on HWiNFO, see the [HWiNFO](http://www.hwinfo.com/) website. The HWiNFO application can be downloaded [here](http://www.hwinfo.com/download.php). The Rainmeter plugin can be downloaded [here](http://www.hwinfo.com/addons.php) and documentation can be found [here](http://www.hwinfo.com/forum/Thread-Rainmeter-plug-in-for-HWiNFO-3-2).
