@@ -31,6 +31,6 @@ To display the weather in your location, the Weather Meter gadget must be config
 5. Please note that ZIP code and postal codes are also valid location code entries (e.g., "10019").
 
 ---
-**Tips:**
+:bulb: **Tips:**
 * In the Weather Meter, click the weather icon to pop up the 5-Day Forecast.
 * Click the location name to go to the location on Google Maps.  Note that the map will show the center of the region where the observation station is located, nearest to your selected coordinates.
