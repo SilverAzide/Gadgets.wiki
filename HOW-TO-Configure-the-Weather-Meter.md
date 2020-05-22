@@ -30,6 +30,7 @@ To display the weather in your location, the Weather Meter gadget must be config
 4. Paste the text into the **Location Code** text box and hit Enter. Your gadget will refresh and show the current weather at your location.
 5. Please note that ZIP code and postal codes are also valid location code entries (e.g., "10019").
 
+---
 **Tips:**
 * In the Weather Meter, click the weather icon to pop up the 5-Day Forecast.
 * Click the location name to go to the location on Google Maps.  Note that the map will show the center of the region where the observation station is located, nearest to your selected coordinates.
