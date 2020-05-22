@@ -1,7 +1,7 @@
-##HOW TO: Configure the All CPU Meter to show fan usage##
+## HOW TO: Configure the All CPU Meter to show fan usage
 The All CPU Meter gadget can be configured to display fan usage when used in conjunction with either the SpeedFan or HWiNFO monitoring applications. The application **must** be running in the background. The All CPU Meter and GPU Meter gadgets share fan settings, so both gadgets will need to be configured (HWiNFO-specific settings can be ignored if using SpeedFan).
 
-###Using SpeedFan###
+### Using SpeedFan
 SpeedFan's indexes to the fan values are dependent on your system configuration. As a result, SpeedFan must be configured so that All CPU Meter will monitor the proper fan. To configure SpeedFan, do the following:
 1. Open SpeedFan and click the **Configure** button.
 2. If you have not already configured the temperatures, follow the SpeedFan instructions [here](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures.md).
@@ -14,7 +14,7 @@ SpeedFan's indexes to the fan values are dependent on your system configuration.
 9. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings skin.
 10. Check the **Show Core Temperatures** and **Show Fan Usage** options (both options must be checked).
 
-##Using HWiNFO##
+### Using HWiNFO
 The HWiNFO plugin requires an extensive amount of configuration to successfully work with Rainmeter. To display CPU fan usage in the All CPU Meter gadget, do the following:
 1. Open HWiNFO and on the main screen click the Sensors button on the toolbar. Alternatively, you can right-click the HWiNFO tray icon and select the Sensors option.
 2. At the bottom of the Sensors screen, click the **Configure Sensors** button.
