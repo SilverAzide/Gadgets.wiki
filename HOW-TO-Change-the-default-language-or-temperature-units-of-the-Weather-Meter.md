@@ -1,14 +1,14 @@
-##HOW TO: Change the default language or temperature units of the Weather Meter##
+## HOW TO: Change the default language or temperature units of the Weather Meter ##
 By default, the Weather Meter gadget will attempt to configure itself to use the language and temperature units that match or most closely match the locale as defined by your Windows configuration. Not all languages are supported by the Weather Meter, and while there are many languages supported by The Weather Channel, not all are available. Also, there are times where you may have your computer set for one locale, but you want to see the weather in a different locale (for example, you have your PC set to English (US) but you want to see the weather in French). If you want to force the temperature scale to be different than the scale used in your locale, you must select a locale that uses the scale you want (e.g., you can select "English (US)" to force temperatures to be in Fahrenheit).
 
 There are two ways to manually configure the locale for your Weather Meter gadget.
 
-###If your desired language is one that is natively supported by the Weather Meter:###
+### If your desired language is one that is natively supported by the Weather Meter: ###
 1. Right-click the Weather Meter gadget.
 2. From the **Custom skin actions** menu, select the language you want to use. (Note that Chinese and Japanese are not natively supported; large parts of the UI will still be in English.)
 3. From the **Custom skin actions** menu, select **Automatic (Default)** to have the Weather Meter use your Windows locale and to restore default behavior.
 
-###To manually configure the Weather Meter for custom languages or custom time and date formatting, do the following:###
+### To manually configure the Weather Meter for custom languages or custom time and date formatting, do the following: ###
 1. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
 2. Uncheck the **Use Windows Regional Settings** option.
 3. Navigate to your Gadgets Resources folder, typically `C:\Users\<username>\Documents\Rainmeter\Skins\Gadgets\@Resources`.
