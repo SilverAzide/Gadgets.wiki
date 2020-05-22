@@ -11,7 +11,7 @@ If your computer has multiple GPUs (e.g., a dual GPU video card, SLI video cards
 ### For systems with more than 3 GPUs (4-way SLI systems), do the following:
 1. Make sure HWiNFO is configured to see your GPUs. If you have nVidia Optimus/AMD Enduro graphics, make sure the setting **Wake disabled GPUs** is checked (this is the default).
 2. Navigate to your Gadgets installation folder, typically `C:\Users\<username>\Documents\Rainmeter\Skins\Gadgets`.
-3. Locate the GPU Meter folder, and in this folder create additional subfolders; for example, `GPU #3`, `GPU #4`, etc. (Please do not rename the main GPU Meter folder, as this will break the hyperlink used in the Settings skin.)
+3. Locate the GPU Meter folder, and in this folder create additional subfolders; for example, "GPU&nbsp;#3", "GPU&nbsp;#4", etc. (Please do not rename the main GPU Meter folder, as this will break the hyperlink used in the Settings skin.)
 4. Copy all the files from the `GPU #0` folder into the new folders.
 5. Right-click the Rainmeter icon in the system tray and select the **Refresh all** option to refresh Rainmeter.
 6. From the GPU Meter, click the wrench in the upper right corner to open the GPU Meter Settings.
