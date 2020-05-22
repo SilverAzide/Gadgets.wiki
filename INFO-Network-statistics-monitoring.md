@@ -25,5 +25,5 @@ There are two ways to configure your Network gadgets. Your first option is to mo
 You will need to reconfigure your network interface settings if you ever rename a network adapter or install a new one.
 
 ---
-**TIP:**<br>
+:bulb: **TIP:**<br>
 To reset your "Current" or "Total" values in the Network Meter, click the corresponding blue **Refresh** button.
