@@ -7,11 +7,11 @@ To display the weather in your location, the Weather Meter gadget must be config
 3. In the search box, enter your city and country (e.g., "London, UK" or "Manhattan, NY, US"), and press Enter. To get more precise coordinates, you can enter street addresses in addition to city, and state/country names (e.g., "1600, Pennsylvania, Washington, DC"). Note that it is best to use commas between house numbers and street names as each component of the address is a different search term.
 4. From the list of locations, click the entry that matches the location you want. Your gadget will refresh and show the current weather at your location.
 5. Alternatively, you can use Google Maps to find your coordinates.
-  * Open your browser and go to <https://www.google.com/maps/>.
-  * Find the location you want to use and left-click the map to drop a pin, or right-click the map and select "What's here?".
-  * In the small pop-up window, click the location coordinates to be taken to that location.
-  * In the left pane, select the _decimal_ coordinates and copy them to your Windows clipboard (do **not** select the DMS coordinates).
-  * Paste the coordinates into the **Location Code** text box in the Weather Meter Settings, being sure to remove any spaces after the comma (e.g., `40.781240,-73.966547`), then hit Enter. Your gadget will refresh and show the current weather at your location.
+    * Open your browser and go to <https://www.google.com/maps/>.
+    * Find the location you want to use and left-click the map to drop a pin, or right-click the map and select "What's here?".
+    * In the small pop-up window, click the location coordinates to be taken to that location.
+    * In the left pane, select the _decimal_ coordinates and copy them to your Windows clipboard (do **not** select the DMS coordinates).
+    * Paste the coordinates into the **Location Code** text box in the Weather Meter Settings, being sure to remove any spaces after the comma (e.g., `40.781240,-73.966547`), then hit Enter. Your gadget will refresh and show the current weather at your location.
 
 ### To configure your gadget to use the "long" location codes, do the following:
 1. Open your browser and go to <https://weather.com/>.
