@@ -5,3 +5,6 @@ You can easily configure your Gadgets to show multiple clocks simultaneously. To
 3. Copy all the files and subfolders from the main Chronometer folder into the new folders.
 4. Right-click the Rainmeter icon in the system tray and select the **Refresh all** option to refresh Rainmeter.
 5. Select the new Chronometer gadgets and configure each one as needed. Please note that while each gadget is independent, they do share a few common settings, but each clock can have a different appearance and timezone.
+
+---
+![](https://github.com/SilverAzide/Gadgets/wiki/Images/Chronometer-Analog-x3.png)
