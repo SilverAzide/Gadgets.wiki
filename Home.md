@@ -27,4 +27,4 @@ Welcome to the Gadgets wiki!
 * [HOW TO: Configure the Weather Meter](./HOW-TO-Configure-the-Weather-Meter)
 * [HOW TO: Change the default language or temperature units of the Weather Meter](./HOW-TO-Change-the-default-language-or-temperature-units-of-the-Weather-Meter)
 #### Common Problems
-* HOW TO: Fix problems with your Performance Counter database
+* [HOW TO: Fix your Performance Counters database](./HOW-TO-Fix-your-Performance-Counters-database)
