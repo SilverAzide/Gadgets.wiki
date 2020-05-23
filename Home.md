@@ -26,5 +26,6 @@ Welcome to the Gadgets wiki!
 ![Weather Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Weather-Meter.png)
 * [HOW TO: Configure the Weather Meter](./HOW-TO-Configure-the-Weather-Meter)
 * [HOW TO: Change the default language or temperature units of the Weather Meter](./HOW-TO-Change-the-default-language-or-temperature-units-of-the-Weather-Meter)
+* [HOW TO: Configure the Weather Meter to show multiple locations](./HOW-TO-Configure-the-Weather-Meter-to-show-multiple-locations)
 #### Common Problems
 * [HOW TO: Fix your Performance Counters database](./HOW-TO-Fix-your-Performance-Counters-database)
