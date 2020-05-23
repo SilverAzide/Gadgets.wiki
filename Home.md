@@ -1,28 +1,30 @@
 Welcome to the Gadgets wiki!
 
 #### All CPU Meter
-![All CPU Meter](https://github.com/SilverAzide/Gadgets/blob/master/Images/All-CPU-Meter.png)
+![All CPU Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/All-CPU-Meter.png)
 * [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures)
 * [HOW TO: Configure the All CPU Meter to show fan usage](./HOW-TO-Configure-the-All-CPU-Meter-to-show-fan-usage)
 #### Battery Meter
-![Battery Meter](https://github.com/SilverAzide/Gadgets/blob/master/Images/Battery-Meter.png)
+![Battery Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Battery-Meter.png)
 #### Calendar
-![Calendar](https://github.com/SilverAzide/Gadgets/blob/master/Images/Calendar-Month.png) ![Calendar (Large Day enabled)](https://github.com/SilverAzide/Gadgets/blob/master/Images/Calendar-Day.png) ![Calendar + Day](https://github.com/SilverAzide/Gadgets/blob/master/Images/Calendar-Month-Plus-Day.png)
+![Calendar](https://github.com/SilverAzide/Gadgets/wiki/Images/Calendar-Month.png) ![Calendar (Large Day enabled)](https://github.com/SilverAzide/Gadgets/wiki/Images/Calendar-Day.png) ![Calendar + Day](https://github.com/SilverAzide/Gadgets/wiki/Images/Calendar-Month-Plus-Day.png)
 #### Chronometer
-![Chronometer](https://github.com/SilverAzide/Gadgets/blob/master/Images/Chronometer.png)
+![Chronometer](https://github.com/SilverAzide/Gadgets/wiki/Images/Chronometer.png)
 * [HOW TO: Create multiple Chronometers](./HOW-TO-Create-multiple-Chronometers)
 #### Drives Meter
-![Drives Meter](https://github.com/SilverAzide/Gadgets/blob/master/Images/Drives-Meter.png)
+![Drives Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Drives-Meter.png)
 #### GPU Meter
-![GPU Meter](https://github.com/SilverAzide/Gadgets/blob/master/Images/GPU-Meter.png)
+![GPU Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/GPU-Meter.png)
 * [HOW TO: Configure the GPU Meter](./HOW-TO-Configure-the-GPU-Meter)
 * [HOW TO: Configure the GPU Meter to monitor multiple GPUs](./HOW-TO-Configure-the-GPU-Meter-to-monitor-multiple-GPUs)
 #### Network Meter (including Wireless Meter)
-![Network Meter](https://github.com/SilverAzide/Gadgets/blob/master/Images/Network-Meter.png)
+![Network Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Network-Meter.png)
 * [INFO: Network statistics monitoring in Rainmeter](./INFO-Network-statistics-monitoring#info-network-statistics-monitoring)
 * [HOW TO: Configure your Network Meter gadget](./INFO-Network-statistics-monitoring#how-to-configure-your-network-meter-gadget)
 * [HOW TO: Configure the Network Meter to monitor a VPN connection or a virtual network interface](./HOW-TO-Configure-the-Network-Meter-to-monitor-a-VPN-connection-or-a-virtual-network-interface)
 #### Weather Meter
-![Weather Meter](https://github.com/SilverAzide/Gadgets/blob/master/Images/Weather-Meter.png)
+![Weather Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Weather-Meter.png)
 * [HOW TO: Configure the Weather Meter](./HOW-TO-Configure-the-Weather-Meter)
 * [HOW TO: Change the default language or temperature units of the Weather Meter](./HOW-TO-Change-the-default-language-or-temperature-units-of-the-Weather-Meter)
+#### Common Problems
+* HOW TO: Fix problems with your Performance Counter database
