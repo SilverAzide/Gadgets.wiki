@@ -6,7 +6,7 @@ There are two ways to manually configure the locale for your Weather Meter gadge
 ### If your desired language is one that is natively supported by the Weather Meter:
 1. Right-click the Weather Meter gadget.
 2. From the **Custom skin actions** menu, select the language you want to use. (Note that Chinese and Japanese are not natively supported; large parts of the UI will still be in English.)
-3. From the **Custom skin actions** menu, select **Automatic (Default)** to have the Weather Meter use your Windows locale and to restore default behavior.![Weather Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Weather-Meter-Custom-Actions.png)
+3. From the **Custom skin actions** menu, select **Automatic (Default)** to have the Weather Meter use your Windows locale and to restore default behavior.<br>![Weather Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Weather-Meter-Custom-Actions.png)
 
 ### To manually configure the Weather Meter for custom languages or custom time and date formatting, do the following:
 1. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
