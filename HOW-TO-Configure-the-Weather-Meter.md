@@ -1,5 +1,5 @@
 ## HOW TO: Configure the Weather Meter
-To display the weather in your location, the Weather Meter gadget must be configured with the **Location Code** used by [The Weather Channel](https://weather.com/). The Weather Channel supports three (3) different location code formats: "long" codes, "short" codes (the legacy format codes, which include ZIP codes and postal codes), and decimal latitude and longitudes.
+To display the weather in your location, the Weather Meter gadget must be configured with the **Latitude** and **Longitude** of the location you want to monitor. The legacy "short" codes (which include ZIP codes and postal codes) and the newer hexadecimal "long" codes are not supported.
 
 ### To configure your gadget to use decimal latitude/longitude codes, do the following:
 1. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
@@ -10,25 +10,9 @@ To display the weather in your location, the Weather Meter gadget must be config
     * Open your browser and go to <https://www.google.com/maps/>.
     * Find the location you want to use and left-click the map to drop a pin, or right-click the map and select "What's here?".
     * In the small pop-up window, click the location coordinates to be taken to that location.
-    * In the left pane, select the _decimal_ coordinates and copy them to your Windows clipboard (do **not** select the DMS coordinates).
-    * Paste the coordinates into the **Location Code** text box in the Weather Meter Settings, being sure to remove any spaces after the comma (e.g., `40.781240,-73.966547`), then hit Enter. Your gadget will refresh and show the current weather at your location.
-
-### To configure your gadget to use the "long" location codes, do the following:
-1. Open your browser and go to <https://weather.com/>.
-2. On The Weather Channel home page, enter your city and country in the search box (e.g., "London, UK" or "New York, NY, US"), and press Enter. You can also enter US ZIP codes or postal codes.
-3. When you find your correct location you will be taken to the page where the weather is displayed.
-4. Check the URL displayed in the address bar of your browser. It should look something like:<br>
-`https://weather.com/weather/today/l/f892433d7660da170347398eb8e3d722d8d362fe7dd15af16ce88324e1b96e70`.
-5. The location code is the 64-character hex string shown at the end of the URL ("`f892433d7660da170347398eb8e3d722d8d362fe7dd15af16ce88324e1b96e70`"). Select this text and copy it to your Windows clipboard.
-6. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
-7. Paste the text into the **Location Code** text box and hit Enter. Your gadget will refresh and show the current weather at your location.
-
-### To configure your gadget to use the "short" or "legacy" location codes, do the following:
-1. Open your browser and go to <https://weather.codes> and search for your location (e.g., "London" or "New York").
-2. A list of 8-character codes will be shown (e.g., "USNY0998"). Select the code that most applies to your desired location and copy it to your Windows clipboard.
-3. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
-4. Paste the text into the **Location Code** text box and hit Enter. Your gadget will refresh and show the current weather at your location.
-5. Please note that ZIP code and postal codes are also valid location code entries (e.g., "10019").
+    * In the left pane, select the _decimal_ latitude (the first number of the pair) and copy it to your Windows clipboard (do **not** select the DMS coordinate). Paste the latitude into the **Latitude** text box in the Weather Meter Settings, being sure to remove any leading or trailing spaces, then press Enter to save the change.
+    * Next, select the _decimal_ longitude (the first second of the pair) and copy it to your Windows clipboard (do **not** select the DMS coordinate). Paste the longitude into the **Longitude** text box in the Weather Meter Settings, being sure to remove any leading or trailing spaces, then press Enter.
+    * Your gadget will refresh and show the current weather at your location.
 
 ---
 :bulb: **Tips:**
