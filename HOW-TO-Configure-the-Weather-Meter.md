@@ -11,7 +11,7 @@ To display the weather in your location, the Weather Meter gadget must be config
     * Find the location you want to use and left-click the map to drop a pin, or right-click the map and select "What's here?".
     * In the small pop-up window, click the location coordinates to be taken to that location.
     * In the left pane, select the _decimal_ latitude (the first number of the pair) and copy it to your Windows clipboard (do **not** select the DMS coordinate). Paste the latitude into the **Latitude** text box in the Weather Meter Settings, being sure to remove any leading or trailing spaces, then press Enter to save the change.
-    * Next, select the _decimal_ longitude (the first second of the pair) and copy it to your Windows clipboard (do **not** select the DMS coordinate). Paste the longitude into the **Longitude** text box in the Weather Meter Settings, being sure to remove any leading or trailing spaces, then press Enter.
+    * Next, select the _decimal_ longitude (the second number of the pair) and copy it to your Windows clipboard (do **not** select the DMS coordinate). Paste the longitude into the **Longitude** text box in the Weather Meter Settings, being sure to remove any leading or trailing spaces, then press Enter.
     * Your gadget will refresh and show the current weather at your location.
 
 ---
