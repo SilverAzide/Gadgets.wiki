@@ -1,7 +1,7 @@
 ## HOW TO: Configure the Weather Meter
 To display the weather in your location, the Weather Meter gadget must be configured with the **Latitude** and **Longitude** of the location you want to monitor. The legacy "short" codes (which include ZIP codes and postal codes) and the newer hexadecimal "long" codes are not supported.
 
-### To configure your gadget to use decimal latitude/longitude codes, do the following:
+### To configure your gadget for your latitude and longitude, do the following:
 1. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
 2. Click the **Search** icon (magnifying glass) to open the Location Search window.
 3. In the search box, enter your city and country (e.g., "London, UK" or "Manhattan, NY, US"), and press Enter. To get more precise coordinates, you can enter street addresses in addition to city, and state/country names (e.g., "1600, Pennsylvania, Washington, DC"). Note that it is best to use commas between house numbers and street names as each component of the address is a different search term.

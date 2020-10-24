@@ -4,7 +4,7 @@ The All CPU Meter gadget can be configured to display fan usage when used in con
 ### Using SpeedFan
 SpeedFan's indexes to the fan values are dependent on your system configuration. As a result, SpeedFan must be configured so that All CPU Meter will monitor the proper fan. To configure SpeedFan, do the following:
 1. Open SpeedFan and click the **Configure** button.
-2. If you have not already configured the temperatures, follow the SpeedFan instructions [here](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-speedfan).
+2. If you have not already configured Speedfan to report temperatures, follow the SpeedFan instructions [here](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-speedfan).
 3. In the SpeedFan Configuration window, select the **Fans** tab.
 4. Reorder the Fan entries by dragging the items up or down in the list, so that your CPU fan is the first item in the list (it may be difficult to tell which fan is the CPU fan; you will need to determine this yourself).
 5. Click **OK** and minimize the SpeedFan app.
@@ -14,15 +14,10 @@ SpeedFan's indexes to the fan values are dependent on your system configuration.
 
 ### Using HWiNFO
 The HWiNFO plugin requires an extensive amount of configuration to successfully work with Rainmeter. To display CPU fan usage in the All CPU Meter gadget, do the following:
-1. Open HWiNFO and on the main screen click the Sensors button on the toolbar. Alternatively, you can right-click the HWiNFO tray icon and select the Sensors option.
-2. At the bottom of the Sensors screen, click the **Configure Sensors** button.
-3. Change the **Scan Interval** to `1000` milliseconds and click the **Set** button.
-4. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
-5. Click **OK** to save your changes and then minimize the window.
-6. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
-7. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
-8. Check the **Show Core Temperatures** and **Show Fan Usage** options (both options must be checked).
-9. If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
+1. If you have not already configured HWiNFO to report temperatures, follow the HWiNFO instructions [here](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-hwinfo).
+2. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
+3. Check the **Show Core Temperatures** and **Show Fan Usage** options (both options must be checked).
+4. If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
 
 ---
 For more information on the Rainmeter plugins, see the [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>

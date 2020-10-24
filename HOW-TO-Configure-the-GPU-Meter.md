@@ -10,7 +10,7 @@ The GPU Meter gadget requires using the HWiNFO monitoring application. HWiNFO **
 6. From the GPU Meter, click the wrench in the upper right corner to open the GPU Meter Settings.
 7. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
 8. Save the HWiNFO configuration file and click the blue **Refresh** icon to refresh Rainmeter.
-9. Check the **Show Temps in °F** if needed to match your HWiNFO configuration.
+9. Check the **Show Temperatures in °F** if needed to match your HWiNFO configuration.
 10. If known, enter the maximum GPU fan speed in the **Max GPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and the GPU Meter will learn the maximum value over time.
 
 ---
