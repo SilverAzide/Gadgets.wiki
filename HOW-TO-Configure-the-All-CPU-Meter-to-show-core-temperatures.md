@@ -6,8 +6,8 @@ CoreTemp does not require any special configuration to succesfully work with the
 1. If you want temperatures to be shown in Fahrenheit, open CoreTemp and select **Options** > **Settings** > **Display** tab. Check the **Display temperatures in Fahrenheit** option and click **Apply**.
 2. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings skin.
 3. Check the **Show Core Temperatures** option.
-4. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
-5. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
+4. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
+5. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
 
 ### Using SpeedFan
 SpeedFan does not report temperatures in a consistent manner; the indexes to the temperature values are dependent on your system configuration. As a result, SpeedFan must be configured so that the All CPU Meter will report the proper temperatures. To configure SpeedFan, do the following:
@@ -28,8 +28,8 @@ The HWiNFO plugin requires an extensive amount of configuration to successfully 
 6. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
 7. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
 8. In the Settings, check the **Show Core Temperatures** option.
-9. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
-10. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
+9. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
+10. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
 
 ---
 For more information on the Rainmeter plugins, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp) and [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>
