@@ -12,11 +12,12 @@ CoreTemp does not require any special configuration to succesfully work with the
 ### Using SpeedFan
 SpeedFan does not report temperatures in a consistent manner; the indexes to the temperature values are dependent on your system configuration. As a result, SpeedFan must be configured so that the All CPU Meter will report the proper temperatures. To configure SpeedFan, do the following:
 1. Open SpeedFan and click the **Configure** button. Select the **Temperatures** tab.
-2. Drag each of the items labeled "Core" to the top of the list, so that all your CPU cores are ordered sequentially as the first set of temperature values.
+2. Drag each of the items labeled "Core" to the top of the list, so that all your CPU cores are ordered sequentially as the first set of temperature values. If you have an AMD CPU and individual core temperatures are not available, select the overall CPU temperature and drag this item to the top of the list.
 3. Click the **Options** tab and ensure the **Celsius** option is selected (this is a requirement of the Rainmeter plugin). Click **OK**.
 4. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings skin.
 5. Check the **Show Core Temperatures** option.
 6. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
+7. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option, because AMD CPUs do not report temperatures on a per-core basis. If the **Show Temperatures Per-Core** option is unchecked, the **Override TjMax** option _must_ be checked because SpeedFan cannot report this value even for Intel CPUs.
 
 ### Using HWiNFO
 The HWiNFO plugin requires an extensive amount of configuration to successfully work with Rainmeter. Once successfully configured, the main HWiNFO application handles temperature unit conversion; the HWiNFO plugin relies on the main HWiNFO application to do the conversion. By default, HWiNFO reports temperatures in Celsius. To configure HWiNFO, do the following:
