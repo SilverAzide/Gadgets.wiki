@@ -1,1 +1,1 @@
-[Gadgets Home](https://github.com/SilverAzide/Gadgets)
+[Gadgets Home](https://github.com/SilverAzide/Gadgets/#readme)
