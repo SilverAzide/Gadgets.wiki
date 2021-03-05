@@ -1,4 +1,4 @@
-## INFO: CPU performance monitoring
+## INFO: CPU performance exceeds 100%
 
 ### Symptom
 Starting with Windows 8, a change was made to the way that Task Manager and Performance Monitor report CPU utilization. With this change, CPU utilization may appear to exceed 100% when the system is under a heavy load, especially when capacity is boosted by Intel Turbo Boost.
@@ -6,8 +6,8 @@ Starting with Windows 8, a change was made to the way that Task Manager and Perf
 ### Cause
 This change affects the way that CPU utilization is computed. **_The values in Task Manager now correspond to the `Processor Information > % Processor Utility` and `Processor Information > % Privileged Utility` performance counters, not to the `Processor > % Processor Time` and `Processor > % Privileged Time` counters as in Windows 7_**.
 
-:information_source: Rainmeter's `CPU` measure and the `UsageMonitor` plugin with the `CPU` alias both use the Windows 7-style `Processor > % Processor Time` counter.  
-:information_source: Task Manager's CPU Performance tab will truncate (or clamp) CPU utilization values to 100%. Windows Resource Monitor will show values over 100%.
+:warning: Rainmeter's `CPU` measure and the `UsageMonitor` plugin with the `CPU` alias both use the Windows 7-style `Processor > % Processor Time` counter.  
+:warning: Task Manager's CPU Performance tab will truncate (or clamp) CPU utilization values to 100%. Windows Resource Monitor will show values over 100%.
 
 ### More information
 The difference between the two counter types concerns how they measure the actual work that the processor performs. The time-based performance counters measure the percentage of time that the processor is busy, whereas the utility performance counters measure how much work the processor actually performs. The utility performance counters take into account the processor performance state and Turbo Boost-based enhancements to measure and normalize the work that's being done by the CPU.
@@ -20,7 +20,7 @@ If you prefer to monitor performance in the manner of Windows 7 and traditional 
 ![All CPU Meter - % Performance Utility vs. % Performance Time](https://github.com/SilverAzide/Gadgets/wiki/Images/All-CPU-Meter-Performance-Modes.png)  
 _% Performance Utility vs. % Performance Time  
 Two All CPU Meters monitoring a 2.6 GHz CPU running in Turbo Boost mode.  
-Legacy Mode is shown at right._
+"Legacy Mode" is shown at right._
 
 ### Rainmeter Addendum
 Some users with machines having more than 64 logical cores have reported that the Rainmeter `CPU` measure and the `UsageMonitor` plugin with the `CPU` alias do not report any data (and in the case of the `CPU` measure, will throw errors) when attempting to monitor logical cores above the 64th. The `Processor Information` performance counter is reported to properly handle this scenario, although the All CPU Meter at this time does not support more than 64 logical cores.
