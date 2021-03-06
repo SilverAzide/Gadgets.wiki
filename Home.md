@@ -23,6 +23,8 @@ Welcome to the Gadgets wiki!
 * [INFO: Network statistics monitoring in Rainmeter](./INFO-Network-statistics-monitoring#info-network-statistics-monitoring)
 * [HOW TO: Configure your Network Meter gadget](./INFO-Network-statistics-monitoring#how-to-configure-your-network-meter-gadget)
 * [HOW TO: Configure the Network Meter to monitor a VPN connection or a virtual network interface](./HOW-TO-Configure-the-Network-Meter-to-monitor-a-VPN-connection-or-a-virtual-network-interface)
+#### Top Process Meter
+![Top Process Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Top-Process-Meter.png)
 #### Weather Meter
 ![Weather Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Weather-Meter.png)
 * [HOW TO: Configure the Weather Meter](./HOW-TO-Configure-the-Weather-Meter)
