@@ -21,16 +21,22 @@ SpeedFan does not report temperatures in a consistent manner; the indexes to the
 
 ### Using HWiNFO
 The HWiNFO plugin requires an extensive amount of configuration to successfully work with Rainmeter. Once successfully configured, the main HWiNFO application handles temperature unit conversion; the HWiNFO plugin relies on the main HWiNFO application to do the conversion. By default, HWiNFO reports temperatures in Celsius. To configure HWiNFO, do the following:
-1. Open HWiNFO and on the main screen click the Sensors button on the toolbar. Alternatively, you can right-click the HWiNFO tray icon and select the Sensors option.
-2. At the bottom of the Sensors screen, click the **Configure Sensors** button.
-3. In the **Polling Period** section, change the **Global** option to `1000` milliseconds and click the **Set** button.
-4. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
-5. Click **OK** to save your changes and then minimize the window.
-6. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
-7. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
-8. In the Settings, check the **Show Core Temperatures** option.
-9. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
-10. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
+1. Start HWiNFO and, if the Welcome screen appears, run the program.
+2. Right-click the HWiNFO tray icon and select the **Settings** option.
+3. On the Settings dialog, check the **Shared Memory Support** option. Click **OK** to save your changes.
+   + **IMPORTANT**: If you are using HWiNFO v7.0 or later, note that the "Shared Memory Support" option will automatically disable itself after _12 hours_ of use.  If you want this setting to be permanently enabled, you must purchase the HWiNFO Pro edition.  The GPU Meter is the only Gadget that requires HWiNFO.  If you are only using the All CPU Meter, SpeedFan is an alternative that fully supports all Gadget features.  CoreTemp can also be used but does not report fan speeds.
+   + If you are using the free non-Pro version of HWiNFO and your Gadgets suddenly stop displaying temperature/fan/GPU data, you will need to re-enable the "Shared Memory Support" option.
+   + Unless you need the latest features of HWiNFO, it is recommended you do not upgrade to v7.x or later (if possible). Be aware that at some point older versions will stop recognizing the latest motherboards, CPUs, GPUs, etc., and will become obsolete.
+4. Right-click the HWiNFO tray icon and select the **Sensors** option.
+5. At the bottom of the Sensors screen, click the **Configure Sensors** button.
+6. In the **Polling Period** section, change the **Global** option to `1000` milliseconds and click the **Set** button.
+7. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
+8. Click **OK** to save your changes and then minimize the window.
+9. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
+10. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
+11. In the Settings, check the **Show Core Temperatures** option.
+12. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
+13. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
 
 ---
 For more information on the Rainmeter plugins, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp) and [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>
