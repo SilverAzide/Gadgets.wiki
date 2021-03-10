@@ -21,8 +21,9 @@ The HWiNFO plugin requires an extensive amount of configuration to successfully 
 1. Start HWiNFO and, if the Welcome screen appears, run the program.
 2. Right-click the HWiNFO tray icon and select the **Settings** option.
 3. On the Settings dialog, check the **Shared Memory Support** option.  Click **OK** to save your changes.
-   + **IMPORTANT**: Starting with HWiNFO v7.0, **Shared Memory Support** will only be enabled for _12 hours_ before reverting back to disabled. You will need to purchase the HWiNFO Pro edition to enable this setting to be saved. If you are using the free non-Pro version of HWiNFO and your Gadgets suddenly stop displaying temperature/fan/GPU data, you will need to repeat this step.
-   + Unless you need the latest features of HWiNFO, it is recommended you use HWiNFO v6.42 (if available). Be aware that at some point v6.42 will stop recognizing the latest motherboards, CPUs, GPUs, etc., and will become obsolete.
+   + **IMPORTANT**: If you are using HWiNFO v7.0 or later, note that the **Shared Memory Support** option will automatically disable itself after _12 hours_ of use.  If you want this setting to be permanently enabled, you must purchase the HWiNFO Pro edition.  The GPU Meter is the only Gadget that requires HWiNFO.  If you are only using the All CPU Meter, SpeedFan is an alternative that fully supports all Gadget features.  CoreTemp can also be used but does not report fan speeds.
+   + If you are using the free non-Pro version of HWiNFO and your Gadgets suddenly stop displaying temperature/fan/GPU data, you will need to re-enable the **Shared Memory Support** option.
+   + Unless you need the latest features of HWiNFO, it is recommended you do not upgrade to v7.x or later (if possible). Be aware that at some point older versions will stop recognizing the latest motherboards, CPUs, GPUs, etc., and will become obsolete.
 4. Right-click the HWiNFO tray icon and select the **Sensors** option.
 5. In the **Polling Period** section, change the **Global** option to `1000` milliseconds and click the **Set** button.
 6. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
