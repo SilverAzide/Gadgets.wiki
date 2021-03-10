@@ -18,14 +18,18 @@ SpeedFan does not report temperatures in a consistent manner; the indexes to the
 
 ### Using HWiNFO
 The HWiNFO plugin requires an extensive amount of configuration to successfully work with Rainmeter. Once successfully configured, the main HWiNFO application handles temperature unit conversion; the HWiNFO plugin relies on the main HWiNFO application to do the conversion. By default, HWiNFO reports temperatures in Celsius.
-1. Open HWiNFO and on the main screen click the Sensors button on the toolbar. Alternatively, you can right-click the HWiNFO tray icon and select the Sensors option.
-2. At the bottom of the Sensors screen, click the **Configure Sensors** button.
-3. In the **Polling Period** section, change the **Global** option to `1000` milliseconds and click the **Set** button.
-4. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
-5. Click **OK** to save your changes and then minimize the window.
-6. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
-7. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
-8. Check the **Show Core Temperatures** option, and if needed, check the **Show Temps In °F** option.
+1. Start HWiNFO and, if the Welcome screen appears, run the program.
+2. Right-click the HWiNFO tray icon and select the **Settings** option.
+3. On the Settings dialog, check the **Shared Memory Support** option.  Click **OK** to save your changes.
+   + **IMPORTANT**: Starting with HWiNFO v7.0, **Shared Memory Support** will only be enabled for _12 hours_ before reverting back to disabled. You will need to purchase the HWiNFO Pro edition to enable this setting to be saved. If you are using the free non-Pro version of HWiNFO and your Gadgets suddenly stop displaying temperature/fan/GPU data, you will need to repeat this step.
+   + Unless you need the latest features of HWiNFO, it is recommended you use HWiNFO v6.42 (if available). Be aware that at some point v6.42 will stop recognizing the latest motherboards, CPUs, GPUs, etc., and will become obsolete.
+4. Right-click the HWiNFO tray icon and select the **Sensors** option.
+5. In the **Polling Period** section, change the **Global** option to `1000` milliseconds and click the **Set** button.
+6. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
+7. Click **OK** to save your changes and then minimize the window.
+8. From the All CPU Meter, click the wrench icon in the upper right corner to open the All CPU Meter Settings.
+9. Click the **Notepad** icon to display the HWiNFO configuration file, and carefully follow the instructions in the file to record the values for your various devices. You will need to open the **Shared Memory Viewer** by clicking the Viewer icon, and then use the application to determine the sensor and interface IDs for your system. Further instructions can be found in the configuration file, on the Rainmeter forums, and on the HWiNFO website.
+10. Check the **Show Core Temperatures** option, and if needed, check the **Show Temps In °F** option.
 
 ---
 For more information on the Rainmeter plugins, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp) and [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>
