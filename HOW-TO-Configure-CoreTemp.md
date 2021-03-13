@@ -1,5 +1,5 @@
 ## HOW TO: Configure CoreTemp
-Using CoreTemp with Rainmeter skins requires installing the CoreTemp monitoring application. CoreTemp can be downloaded from [here](https://www.hwinfo.com/download/).
+Using CoreTemp with Rainmeter skins requires installing the CoreTemp monitoring application. CoreTemp can be downloaded [here](https://www.hwinfo.com/download/).
 
 ### CoreTemp Settings
 To configure CoreTemp, do the following:
@@ -18,4 +18,4 @@ The configuration of CoreTemp is complete at this point. The final step is to co
 + [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-coretemp)
 
 ---
-For more information on the CoreTemp plug-in for Rainmeter, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp/) documentation.
+For more information on the Rainmeter plug-in for CoreTemp, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp/) documentation.
