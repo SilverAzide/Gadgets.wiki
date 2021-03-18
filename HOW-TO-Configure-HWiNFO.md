@@ -23,7 +23,7 @@ The next step is to configure the sensors.
 2. At the bottom of the Sensors screen, click the **Configure Sensors** button (gear icon).<br>![HWiNFO Sensor Settings](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings.png)
 3. In the **Polling Period** section, change the **Global** option to `1000` milliseconds and click the **Set** button.
 4. If you want temperatures in Fahrenheit, change the **Temperature Units** setting to **Fahrenheit**.
-5. HWiNFO can only see fans that are running (or have run since the program was started), which can make configuration of your Gadgets difficult. It may be helpful to temporarily enable the **Show all fans** option. This setting can disabled once your fans are configured.
+5. Check the **Show all fans (including stopped or not present)** option. Normally, HWiNFO will only show fans that are running (or have run since the program was started). This can make configuration of your Gadgets difficult, especially for laptops where the fans do not run all the time.
 6. Click **OK** to save your changes.
 7. On the Sensor Settings diloag, click the **Close and Save Changes** button (blue 'X' icon) to minimize the window.
 
