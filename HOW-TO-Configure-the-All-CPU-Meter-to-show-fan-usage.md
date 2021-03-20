@@ -18,6 +18,5 @@ Using HWiNFO will allow your All CPU Meter to show core temperatures and CPU fan
 
 ---
 For more information on the SpeedFan plug-in, see the [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>
-Tips on using HWiNFO with Rainmeter can be found [here](https://forum.rainmeter.net/viewtopic.php?f=118&t=21939).<br>
+Tips on using HWiNFO with Rainmeter can be found [here](https://docs.rainmeter.net/tips/hwinfo/).<br>
 For more information on HWiNFO, see the [HWiNFO](https://www.hwinfo.com/) website. The HWiNFO application can be downloaded [here](https://www.hwinfo.com/download/).<br>
-The Rainmeter plug-in for HWiNFO can be downloaded [here](https://www.hwinfo.com/addons/) and documentation can be found [here](https://www.hwinfo.com/forum/Thread-Rainmeter-plug-in-for-HWiNFO-3-2).
