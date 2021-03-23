@@ -2,8 +2,8 @@
 Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No other applications are required. HWiNFO configuration is much more complex than CoreTemp or SpeedFan.
 
 ### Install HWiNFO
-The Gadgets require HWiNFO 7.01 or later. Please note that you **do not** need the HwiNFO Pro edition; the free edition will work fine.
-> :thumbsup: The HWiNFO author has worked closely with the Rainmeter community and has been very supportive of keeping HWiNFO free for Rainmeter users. I encourage everyone who can afford it to purchase a copy of the program to show your appreciation for the author's efforts.
+The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need the HwiNFO Pro edition; the free edition will work fine.
+>:thumbsup: The HWiNFO author has worked closely with the Rainmeter community and has been very supportive of keeping HWiNFO free for Rainmeter users. I encourage everyone who can afford it to purchase a copy of the program to show your appreciation for the author's efforts.
 
 1. Download HWiNFO [here](https://www.hwinfo.com/download/).
 2. Install the application and run it.
@@ -14,7 +14,7 @@ Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 1. When launching HWiNFO the first time, the Welcome splash screen will appear.<br>![HWiNFO Welcome](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Welcome.png)
 2. For the best user experience, check the **Sensors-only** option.
 3. Click the **Settings** button to open the Settings window.<br>![HWiNFO Settings](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Settings.png)
-4. NOTE: Unlike previous versions of HWiNFO, you **do not** need to enable the **Shared Memory Support** option.
+4. Unlike previous versions of HWiNFO, you **do not** need to enable the **Shared Memory Support** option. You can enable this option if you use other skins that do require it.
 5. If you would like HWiNFO to start automatically when you log into Windows, check the **Auto Start** option.
 6. If your computer has multiple GPUs, you may need to check one or both of the **Wake disabled GPUs** options and the **Poll Sleeping GPUs** options if HWiNFO cannot find your GPU when it is inactive.
 7. Click **OK** to save your changes.
@@ -22,6 +22,7 @@ Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 
 ### Sensor Settings
 After configuring the HWiNFO settings, the next step is to configure the Sensor settings.
+>:bulb: **Tip:** HWiNFO cannot "see" certain hardware that is not active. For example, fans that are not spinning, laptop batteries that are not charging or discharging, etc. Your configuration can also be affected by plugging in removeable drives. For best results, briefly ensure that your fans are spinning, batteries are changing/discharging, and commonly used removable drives are plugged in.  Once you have completed the steps that follow, you can restore/resume your normal usage.
 
 1. Right-click the HWiNFO tray icon and select the **Sensors** option.<br>![HWiNFO Menu](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Menu.png)
 2. At the bottom of the Sensor Status screen, click the **Configure Sensors** button ![Configure Sensors](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Button.png).
@@ -52,7 +53,7 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + The `Charge Level` percentage on the battery sensor(s), if available;
    + The `Battery Voltage` entry on the battery sensor(s), if available;
    + The `Charge Rate` wattage entry on the battery sensor(s), if available;
-9. As entries are selected for reporting, you might notice they are assigned an **Index** number. This index will be the key to mapping your Gadget to the sensor entry in HWiNFO. It is important to note that if you later add or remove entries for reporting, the index values may change and the list of indexes may be reordered. If this occurs, your Gadgets will need to be reconfigured to reference the proper indexes.
+9. As entries are selected for reporting, you may notice they are assigned an **Index** number. This index is the key to mapping your Gadget configuration to the sensor entries in HWiNFO. It is important to note that if you later add or remove entries for reporting, the index values may change and the list of indexes may be reordered. If this occurs, your Gadgets will need to be reconfigured to reference the proper indexes.
 10. Click **OK** on the Sensor Settings dialog.
 11. On the Sensors dialog, click the **Close and Save Changes** button ![Close Button](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Close.png) to minimize the window.
 
