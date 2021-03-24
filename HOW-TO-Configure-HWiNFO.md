@@ -22,7 +22,6 @@ Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 
 ### Sensor Settings
 After configuring the HWiNFO settings, the next step is to configure the Sensor settings.
->:bulb: **Tip:** HWiNFO cannot "see" certain hardware that is not active. For example, fans that are not spinning, laptop batteries that are not charging or discharging, etc. Your configuration can also be affected by plugging in removeable drives. For best results, briefly ensure that your fans are spinning, batteries are changing/discharging, and commonly used removable drives are plugged in.  Once you have completed the steps that follow, you can restore/resume your normal usage.
 
 1. Right-click the HWiNFO tray icon and select the **Sensors** option.<br>![HWiNFO Menu](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Menu.png)
 2. At the bottom of the Sensor Status screen, click the **Configure Sensors** button ![Configure Sensors](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Button.png).
@@ -32,13 +31,13 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
 6. Select the **HWiNFO Gadget** tab.<br>![HWiNFO Sensor Settings Gadget Tab](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Gadget.png)
 7. Check the **Enable reporting to Gadget** option.
    >**NOTE:** To be clear, this tab and this option are in reference to the [HWiNFO Windows Sidebar Gadget](https://www.hwinfo.com/add-ons/), not the Rainmeter-based [Gadgets](https://github.com/SilverAzide/Gadgets#readme). Rainmeter skins can take advantage of HWiNFO's Sidebar Gadget configuration to allow using HWiNFO without the need to use the "Shared Memory Support" feature, and thus not require using the HWiNFO Pro edition of the application.
-8. An "Entry" can be selected for monitoring by selecting the item in the list and checking the **Report value in Gadget** option. (Control-click or shift-click to select multiple entries.) Select the following entries (the actual names may differ depending on your hardware):
+8. An "Entry" can be selected for monitoring by selecting the item in the list and checking the **Report value in Gadget** option. (Control-click or shift-click to select multiple entries.)
+   Select the following entries (the actual names may differ depending on your hardware):
    + All `Core Clock` clock frequency entries (one per physical core) from the CPU sensor;
    + All `Core` temperature entries (one per physical core) from the CPU's DTS (Digital Thermal Sensor) sensor, if available;
    + The `Core 0 Distance to TjMax` temperature entry, if available;
    + The `Core Max` (maximum of all cores) temperature entry if available; if not available, the "CPU(Tdie)" entry;
    + The CPU fan RPM on the motherboard sensor;
-   + The GPU fan RPM on the motherboard sensor, if available;
    + The `GPU Temperature` entry on the GPU sensor(s);
    + The `GPU Core Voltage` entry on the GPU sensor(s);
    + The `GPU Clock` entry on the GPU sensor(s);
@@ -46,13 +45,9 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + The `GPU Core Load` (or "GPU Usage") percentage entry on the GPU sensor(s);
    + The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
    + The `GPU Memory Allocated` (or `GPU Memory Usage` in megabytes) entry on the GPU sensor(s);
-   + The GPU fan RPM on the GPU sensor(s), if available;
    + The `GPU Fan Usage` percentage on the GPU sensor(s), if available;
-   + The `Battery Voltage` entry on the battery sensor(s), if available;
-   + The `Remaining Capacity` watt-hours on the battery sensor(s), if available;
-   + The `Charge Level` percentage on the battery sensor(s), if available;
-   + The `Battery Voltage` entry on the battery sensor(s), if available;
-   + The `Charge Rate` wattage entry on the battery sensor(s), if available;
+   + The GPU fan RPM on RPM on the GPU sensor(s) or on the motherboard sensor, whichever is available.
+   >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable all entries for reporting, as it will noticeably impact your system performance.
 9. As entries are selected for reporting, you may notice they are assigned an **Index** number. This index is the key to mapping your Gadget configuration to the sensor entries in HWiNFO. It is important to note that if you later add or remove entries for reporting, the index values may change and the list of indexes may be reordered. If this occurs, your Gadgets will need to be reconfigured to reference the proper indexes.
 10. Click **OK** on the Sensor Settings dialog.
 11. On the Sensors dialog, click the **Close and Save Changes** button ![Close Button](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Close.png) to minimize the window.
