@@ -1,9 +1,16 @@
 ## HOW TO: Configure HWiNFO
-Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No other applications are required. HWiNFO configuration is much more complex than CoreTemp or SpeedFan.
+Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp or SpeedFan.
+
+### Some Things to Keep in Mind
++ Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded core acts as two "logical cores". If you have a 4-core/8-thread CPU, or 2 2-core/4-thread CPUs, Windows sees these as 8 individual processor cores &mdash; 8 "logical cores" &mdash; in your PC.
++ While Windows, and therefore Rainmeter and the Gadgets, see "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
++ AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
++ On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
++ Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO; which is why HWiNFO is constantly being updated as new hardware comes out.
 
 ### Install HWiNFO
-The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need the HwiNFO Pro edition; the free edition will work fine.
->:thumbsup: The HWiNFO author has worked closely with the Rainmeter community and has been very supportive of keeping HWiNFO free for Rainmeter users. I encourage everyone who can afford it to purchase a copy of the program to show your appreciation for the author's efforts.
+The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need the HWiNFO Pro edition; the free edition will work fine.
+>:thumbsup: The HWiNFO author has worked closely with the Rainmeter community and has been very supportive of keeping HWiNFO free for Rainmeter users. I encourage everyone who can afford it to make at least a one-time purchase of the program to show your appreciation for the author's efforts.
 
 1. Download HWiNFO [here](https://www.hwinfo.com/download/).
 2. Install the application and run it.
@@ -14,7 +21,7 @@ Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 1. When launching HWiNFO the first time, the Welcome splash screen will appear.<br>![HWiNFO Welcome](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Welcome.png)
 2. For the best user experience, check the **Sensors-only** option.
 3. Click the **Settings** button to open the Settings window.<br>![HWiNFO Settings](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Settings.png)
-4. Unlike previous versions of HWiNFO, you **do not** need to enable the **Shared Memory Support** option. You can enable this option if you use other skins that do require it.
+4. Unlike previous versions of HWiNFO, you **do not** need to enable the **Shared Memory Support** option. You do need to enable this option if you use other Rainmeter skins that require it.
 5. If you would like HWiNFO to start automatically when you log into Windows, check the **Auto Start** option.
 6. If your computer has multiple GPUs, you may need to check one or both of the **Wake disabled GPUs** options and the **Poll Sleeping GPUs** options if HWiNFO cannot find your GPU when it is inactive.
 7. Click **OK** to save your changes.
@@ -36,8 +43,8 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + All `Core Clock` clock frequency entries (one per physical core) from the CPU sensor;
    + All `Core` temperature entries (one per physical core) from the CPU's DTS (Digital Thermal Sensor) sensor, if available;
    + The `Core 0 Distance to TjMax` temperature entry, if available;
-   + The `Core Max` (maximum of all cores) temperature entry if available; if not available, the "CPU(Tdie)" entry;
-   + The CPU fan RPM on the motherboard sensor;
+   + The `Core Max` (maximum of all cores) temperature entry if available; if not available, the `CPU(Tdie)` entry;
+   + The `CPU` fan RPM entry on the motherboard sensor;
    + The `GPU Temperature` entry on the GPU sensor(s);
    + The `GPU Core Voltage` entry on the GPU sensor(s);
    + The `GPU Clock` entry on the GPU sensor(s);
@@ -46,14 +53,14 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
    + The `GPU Memory Allocated` (or `GPU Memory Usage` in megabytes) entry on the GPU sensor(s);
    + The `GPU Fan Usage` percentage on the GPU sensor(s), if available;
-   + The GPU fan RPM on RPM on the GPU sensor(s) or on the motherboard sensor, whichever is available.
-   >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable all entries for reporting, as it will noticeably impact your system performance.
+   + The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available.
+   >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable every entry in the list for reporting, as this will noticeably impact your system performance.
 9. As entries are selected for reporting, you may notice they are assigned an **Index** number. This index is the key to mapping your Gadget configuration to the sensor entries in HWiNFO. It is important to note that if you later add or remove entries for reporting, the index values may change and the list of indexes may be reordered. If this occurs, your Gadgets will need to be reconfigured to reference the proper indexes.
 10. Click **OK** on the Sensor Settings dialog.
 11. On the Sensors dialog, click the **Close and Save Changes** button ![Close Button](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Close.png) to minimize the window.
 
 ### OK, What's Next?
-The configuration of HWiNFO is complete at this point. The final step is to configure your Gadgets to work with HWiNFO.
+The configuration of HWiNFO is complete at this point. The final step is to configure your Gadgets to work with your HWiNFO settings.
 
 + [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-hwinfo)
 + [HOW TO: Configure the All CPU Meter to show fan usage](./HOW-TO-Configure-the-All-CPU-Meter-to-show-fan-usage#using-hwinfo)
