@@ -2,8 +2,8 @@
 Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp or SpeedFan.
 
 ### Some Things to Keep in Mind
-+ Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded core acts as two "logical cores". If you have a 4-core/8-thread CPU, or 2 2-core/4-thread CPUs, Windows sees these as 8 individual processor cores &mdash; 8 "logical cores" &mdash; in your PC.
-+ While Windows, and therefore Rainmeter and the Gadgets, see "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
++ Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded core acts as two "logical cores". If you had an 8-core/16-thread CPU, or 2 4-core/8-thread CPUs, Windows sees these as 16 individual processor cores &mdash; 16 "logical cores" &mdash; in your PC.
++ While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; see "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
 + AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
 + On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
 + Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO; which is why HWiNFO is constantly being updated as new hardware comes out.
