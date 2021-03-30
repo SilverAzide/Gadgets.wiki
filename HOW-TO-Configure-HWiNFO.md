@@ -6,7 +6,7 @@ Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No
 + While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; see "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
 + AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
 + On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
-+ Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO; which is why HWiNFO is constantly being updated as new hardware comes out.
++ Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO; which is why HWiNFO is continually being updated as new hardware comes out.
 
 ### Install HWiNFO
 The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need the HWiNFO Pro edition; the free edition will work fine.
@@ -15,7 +15,7 @@ The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need t
 1. Download HWiNFO [here](https://www.hwinfo.com/download/).
 2. Install the application and run it.
 
-### HWiNFO Settings
+### Configure HWiNFO Settings
 Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 
 1. When launching HWiNFO the first time, the Welcome splash screen will appear.<br>![HWiNFO Welcome](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Welcome.png)
@@ -27,7 +27,7 @@ Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 7. Click **OK** to save your changes.
 8. From the Welcome screen click **Run** to run HWiNFO.
 
-### Sensor Settings
+### Configure Sensor Settings
 After configuring the HWiNFO settings, the next step is to configure the Sensor settings.
 
 1. Right-click the HWiNFO tray icon and select the **Sensors** option.<br>![HWiNFO Menu](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Menu.png)
