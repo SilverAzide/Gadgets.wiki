@@ -16,6 +16,6 @@ If your computer has multiple GPUs (e.g., a dual GPU video card, SLI video cards
 5. Right-click the Rainmeter icon in the system tray and select the **Refresh all** option to refresh Rainmeter.
 6. From the GPU Meter, click the wrench in the upper right corner to open the GPU Meter Settings.
 7. Click the **Notepad** icon to open the HWiNFO configuration file. Use the **Shared Memory Viewer** to configure all CPU and GPU information available. Add additional GPU sections, renaming the variables with `GPU3`, `GPU4`, etc. (don't change any other part of the variable names). Save the HWiNFO configuration file when done and click the Refresh button to refresh all dependent gadgets.
-8. Start the GPU Meter for GPU #3, then right click the gadget and select the **Edit skin** menu option. Do a search-and-replace to change all instances of the string `GPU0` to `GPU3`. Save the file and refresh the gadget.
-9. Repeat the previous step for each additional GPU, renaming the variables from `GPU0` to `GPU4`, `GPU5`, etc.
+8. Start the GPU Meter for GPU #3, then right click the gadget and select the **Edit skin** menu option. Find the variable `GpuIndex` and set the value to the proper zero-based index; e.g., `GpuIndex=3`. Save the file and refresh the gadget.
+9. Repeat the previous step for each additional GPU.
 10. Please note that while each GPU Meter is independent, they do share common settings, so changing one GPU Meter's color or size will affect all GPU Meters.

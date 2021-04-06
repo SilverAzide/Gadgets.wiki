@@ -14,7 +14,7 @@ There are two ways to configure your Network gadgets. Your first option is to mo
 3. If you want to take advantage of the improved accuracy provided by the **Network Meter Pro** and **Wireless Meter Pro** gadgets, you will need to install the NetMonitor servce. Select the **Install NetMonitor service** option to install a Windows service that monitors your network interfaces. If the Network Meter Pro or Wireless Meter Pro gadgets are already running, you will need to manually refresh them once the service installation is completed.
 
 ### To monitor _all_ network interfaces, do the following:
-1. Open the **Network Meter Settings** gadget by clicking the wrench icon in the upper right corner of any Network Meter gadget.
+1. Open the **Network Meter Settings** by clicking the wrench icon in the upper right corner of any Network Meter gadget.
 2. In the **Ethernet Interface** text box, enter the full name of your Ethernet adapter.
    * If you don't know the name, click the gear icon to try automatic configuration (requires Windows 8 or later).
    * Or, select the **List my network adapters** option to list all physical or active adapters on your system, and copy the name of your Ethernet adapter from the list.
