@@ -41,9 +41,9 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
 8. An "Entry" can be selected for monitoring by selecting the item in the list and checking the **Report value in Gadget** option. (Control-click or shift-click to select multiple entries.)
    Select the following entries (the actual names may differ depending on your hardware):
    + All `Core Clock` clock frequency entries (one per physical core) from the CPU sensor;
-   + All `Core` temperature entries (one per physical core) from the CPU's DTS (Digital Thermal Sensor) sensor, if available;
+   + All `Core` temperature entries (one per physical core for Intel CPUs, one per CPU die or per CCD/"chiplet" for AMD CPUs) from the CPU's DTS (Digital Thermal Sensor) sensor;
    + The `Core 0 Distance to TjMax` temperature entry, if available;
-   + The `Core Max` (maximum of all cores) temperature entry if available; if not available, the `CPU(Tdie)` entry;
+   + The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
    + The `CPU` fan RPM entry on the motherboard sensor;
    + The `GPU Temperature` entry on the GPU sensor(s);
    + The `GPU Core Voltage` entry on the GPU sensor(s);
