@@ -1,9 +1,10 @@
 ## HOW TO: Fix your Performance Counters database
-Windows Performance Monitor, or PerfMon, is used by Rainmeter to allow retrieving real-time system information that can be displayed in Rainmeter. The Gadgets make extensive use of this facility, primarily in the Drives Meter and in the Top Process Meters.
+Windows Performance Monitor, or PerfMon, is used by Rainmeter to allow retrieving real-time system information that can be displayed in Rainmeter. The Gadgets make extensive use of this facility, primarily in the All CPU Meter, Drives Meter, and the Top Process Meters.
 
 A common problem that can happen from time to time is that the Performance Counters database (used by PerfMon) can become corrupted. For example, if you use the Windows Disk Management utility to change the drive letter assigned to a drive, this will almost always instantly corrupt the database for the affected drives. There are many other scenarios that can cause corruption, including Windows Updates, upgrades, etc.
 
 ### Symptoms
+* The All CPU Meter shows no activity for the individual CPU cores.
 * The Drives Meter shows 100% utilization for one or more drives, even when they are not being used.
 * The Top Process Meters show no activity.
 
