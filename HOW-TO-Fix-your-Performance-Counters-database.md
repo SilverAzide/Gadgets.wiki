@@ -11,7 +11,7 @@ A common problem that can happen from time to time is that the Performance Count
 If any of the symptoms are present, this is a strong indicator that your Performance Counters database is corrupted.
 
 ### Resolution
-Open a Command Prompt or a PowerShell window as an Administator. Enter the following commands, in order
+Open a Command Prompt or a PowerShell window as an Administator. Enter the following commands, in order:
 
 ```batch
 cd c:\windows\system32
