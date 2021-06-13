@@ -26,5 +26,4 @@ Two All CPU Meters monitoring a 2.6 GHz Intel CPU running in Turbo Boost mode.
 Some users with machines having more than 64 logical cores have reported that the Rainmeter `CPU` measure and the `UsageMonitor` plugin with the `CPU` alias do not report any data (and in the case of the `CPU` measure, will throw errors) when attempting to monitor logical cores above the 64th. The `Processor Information` performance counter is reported to properly handle this scenario, although the All CPU Meter at this time does not support more than 64 logical cores.
 
 ---
-Excerpted from [this](https://docs.microsoft.com/en-us/troubleshoot/windows-client/performance/cpu-usage-exceeds-100) Microsoft article, with additions and corrections.
-Portions © Microsoft 2021.
+Excerpted from [this](https://docs.microsoft.com/en-us/troubleshoot/windows-client/performance/cpu-usage-exceeds-100) Microsoft article, with additions and corrections. Portions © 2020 Microsoft.
