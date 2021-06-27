@@ -28,7 +28,7 @@ Using HWiNFO will allow your All CPU Meter to show core temperatures and CPU fan
 5. Save the HWiNFO configuration file and click the blue **Refresh** icon in the Settings to refresh Rainmeter.
 6. Check the **Show Core Temperatures** option.
 7. If you configured HWiNFO to report temperatures in Fahrenheit, check the **Show Temperatures in °F** option.
-8. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
+8. Users with AMD CPUs that do not report per-core temperatures should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. While newer versions of HWiNFO can report per-core temperatures for some AMD CPUs, many AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
 9. If you want to show your CPU fan speed, check the **Show Fan Usage** option.
    + If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
 
