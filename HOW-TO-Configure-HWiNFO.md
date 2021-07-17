@@ -1,9 +1,9 @@
 ## HOW TO: Configure HWiNFO
-Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp or SpeedFan.
+Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp or SpeedFan, so read the following instructions carefully.
 
 ### Some Things to Keep in Mind
-+ Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded core acts as two "logical cores". If you had an 8-core/16-thread CPU, or 2 4-core/8-thread CPUs, Windows sees these as 16 individual processor cores &mdash; 16 "logical cores" &mdash; in your PC.
-+ While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; see "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
++ Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded physical core acts as two "logical cores". If you had an 8-core/16-thread CPU, or 2 4-core/8-thread CPUs, Windows sees these as 16 individual processor cores &mdash; 16 "logical cores" &mdash; in your PC.
++ While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; sees "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
 + AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
 + On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
 + Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO; which is why HWiNFO is continually being updated as new hardware comes out.
@@ -51,7 +51,7 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + The `GPU Memory Clock` entry on the GPU sensor(s);
    + The `GPU Core Load` (or "GPU Usage") percentage entry on the GPU sensor(s);
    + The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
-   + The `GPU Memory Allocated` (or `GPU Memory Usage` in megabytes) entry on the GPU sensor(s);
+   + The `GPU Memory Allocated` (or `GPU Memory Usage`) in megabytes entry on the GPU sensor(s);
    + The `GPU Fan Usage` percentage on the GPU sensor(s), if available;
    + The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available.
    >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable every entry in the list for reporting, as this will noticeably impact your system performance.
