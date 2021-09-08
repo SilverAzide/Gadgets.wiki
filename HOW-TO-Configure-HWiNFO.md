@@ -6,7 +6,7 @@ Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No
 + While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; sees "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
 + AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
 + On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
-+ Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO; which is why HWiNFO is continually being updated as new hardware comes out.
++ Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO, which is why HWiNFO is continually being updated as new hardware comes out.
 
 ### Install HWiNFO
 The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need the HWiNFO Pro edition; the free edition will work fine.
