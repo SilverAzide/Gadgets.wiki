@@ -4,7 +4,7 @@ Welcome to the Gadgets wiki!
 ![All CPU Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/All-CPU-Meter.png)
 + [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures)
 + [HOW TO: Configure the All CPU Meter to show fan usage](./HOW-TO-Configure-the-All-CPU-Meter-to-show-fan-usage)
-+ [INFO: CPU performance exceeds 100%](./INFO-CPU-performance-exceeds-100%25)
++ [INFO: CPU performance exceeds 100%](./INFO-CPU-performance-exceeds-100)
 #### Battery Meter
 ![Battery Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Battery-Meter.png)
 #### Calendar
