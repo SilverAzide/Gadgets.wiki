@@ -47,15 +47,15 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
    + The `CPU` fan RPM entry on the motherboard sensor;
    + The `GPU Temperature` entry on the GPU sensor(s);
-   + The `GPU Core Voltage` entry on the GPU sensor(s);
    + The `GPU Clock` entry on the GPU sensor(s);
    + The `GPU Memory Clock` entry on the GPU sensor(s);
    + The `GPU Core Load` (or "GPU Usage") percentage entry on the GPU sensor(s);
    + The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
    + The `GPU Memory Allocated` (or `GPU Memory Usage`) in megabytes entry on the GPU sensor(s);
    + The `GPU Fan Usage` percentage on the GPU sensor(s) for up to 4 fans per GPU, if available;
-   + The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available, for up to 4 fan sensors per GPU (leave all values blank to disable fan monitoring).
-   >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable every entry in the list for reporting, as this will noticeably impact your system performance.
+   + The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available, for up to 4 fan sensors per GPU (leave all values blank to disable fan monitoring);
+   + The `GPU Core Voltage` entry or any 6 additional sensor entries per GPU.
+      >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable every entry in the list for reporting, as this will noticeably impact your system performance.
 10. As entries are selected for reporting, you may notice they are assigned an **Index** number. This index is the key to mapping your Gadget configuration to the sensor entries in HWiNFO. It is important to note that if you later add or remove entries for reporting, the index values may change and the list of indexes may be reordered. If this occurs, your Gadgets will need to be reconfigured to reference the proper indexes.
 11. Click **OK** on the Sensor Settings dialog.
 12. On the Sensors dialog, click the **Close and Save Changes** button ![Close Button](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Close.png) to minimize the window.
