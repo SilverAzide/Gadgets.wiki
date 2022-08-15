@@ -1,7 +1,7 @@
-## INFO: Language Tags Supported by Weather.com
+# INFO: Language Tags Supported by Weather.com
 The following tables list all the language tags (or locales, in "language"-"region" format) supported by The Weather Channel (weather.com). This list was compiled by scraping the website.
 
-### Tags sorted by Country
+## Tags sorted by Country
 | Tag   | Country \| Language                          |
 |:------|:---------------------------------------------|
 | fr-DZ | Algeria \| Français                          |
@@ -184,7 +184,7 @@ The following tables list all the language tags (or locales, in "language"-"regi
 | es-VE | Venezuela \| Español                         |
 | vi-VN | Vietnam \| Tiếng Việt                        |
 
-### Tags Sorted by Tag (Language-Region)
+## Tags Sorted by Tag (Language-Region)
 | Tag   | Country Name                                 |
 |:------|:---------------------------------------------|
 | ar-AE | United Arab Emirates \| العربية              |
@@ -367,7 +367,7 @@ The following tables list all the language tags (or locales, in "language"-"regi
 | zh-SG | Singapore \| 中文                            |
 | zh-TW | Taiwan \| 中文                               |
 
-### Version
+## Version
 | Version | Date       | Changes          |
 |:--------|:-----------|:-----------------|
 | 1.0.0   | 2022-08-15 | Initial version. |
