@@ -26,7 +26,7 @@ Once HWiNFO is installed, the next step is to configure the HWiNFO settings.
 5. If you would like HWiNFO to start automatically when you log into Windows, check the **Auto Start** option.
 6. If your computer has multiple GPUs, you may need to check one or both of the **Wake disabled GPUs** options and the **Poll Sleeping GPUs** options if HWiNFO cannot find your GPU when it is inactive.
 7. Click **OK** to save your changes.
-8. From the Welcome screen click **Run** to run HWiNFO.
+8. From the Welcome screen click **Start** to run HWiNFO.
 
 ### Configure Sensor Settings
 After configuring the HWiNFO settings, the next step is to configure the Sensor settings.
