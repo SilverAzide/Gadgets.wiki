@@ -45,12 +45,12 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    + All `Core Clock` clock frequency entries (one per physical core) from the CPU sensor;
    + All `Core` temperature entries (one per physical core for Intel CPUs, one per CPU die or per CCD/"chiplet" for AMD CPUs) from the CPU's DTS (Digital Thermal Sensor) sensor;
    + The `Core 0 Distance to TjMax` temperature entry, if available;
-   + The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
+   + The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or for AMD CPUs if available. Otherwise, select the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
    + The `CPU` fan RPM entry on the motherboard sensor;
    + The `GPU Temperature` entry on the GPU sensor(s);
    + The `GPU Clock` entry on the GPU sensor(s);
    + The `GPU Memory Clock` entry on the GPU sensor(s);
-   + The `GPU Core Load` (or "GPU Usage") percentage entry on the GPU sensor(s);
+   + The `GPU Core Load` (or `GPU Usage`) percentage entry on the GPU sensor(s);
    + The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
    + The `GPU Memory Allocated` (or `GPU Memory Usage`) in megabytes entry on the GPU sensor(s);
    + The `GPU Fan Usage` percentage on the GPU sensor(s) for up to 4 fans per GPU, if available;
