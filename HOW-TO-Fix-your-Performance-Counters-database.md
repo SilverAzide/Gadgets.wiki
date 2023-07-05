@@ -4,9 +4,9 @@ Windows Performance Monitor, or PerfMon, is used by Rainmeter to allow retrievin
 A common problem that can happen from time to time is that the Performance Counters database (used by PerfMon) can become corrupted. For example, if you use the Windows Disk Management utility to change the drive letter assigned to a drive, this will almost always instantly corrupt the database for the affected drives. There are many other scenarios that can cause corruption, including Windows Updates, upgrades, etc.
 
 ### Symptoms
-* The All CPU Meter shows no activity for the individual CPU cores.
-* The Drives Meter shows 100% utilization for one or more drives, even when they are not being used.
-* The Top Process Meters show no activity.
+- The All CPU Meter shows no activity for the individual CPU cores.
+- The Drives Meter shows 100% utilization for one or more drives, even when they are not being used.
+- The Top Process Meters show no activity.
 
 If any of the symptoms are present, this is a strong indicator that your Performance Counters database is corrupted.
 

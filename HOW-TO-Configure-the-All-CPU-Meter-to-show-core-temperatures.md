@@ -17,7 +17,7 @@ Using SpeedFan will allow your All CPU Meter to show core temperatures and CPU f
 4. If you want temperatures to be shown in Fahrenheit, check the **Show Temperatures In °F** option.
 5. Users with AMD CPUs should uncheck the **Show Temperatures Per-Core** option, because AMD CPUs do not report temperatures on a per-core basis. If the **Show Temperatures Per-Core** option is unchecked, the **Override TjMax** option _must_ be checked because SpeedFan cannot report this value even for Intel CPUs.
 6. If you want to show your CPU fan speed, check the **Show Fan Usage** option.
-   + If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
+   - If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
 
 ### Using HWiNFO
 Using HWiNFO will allow your All CPU Meter to show core temperatures and CPU fan speed.
@@ -30,7 +30,7 @@ Using HWiNFO will allow your All CPU Meter to show core temperatures and CPU fan
 7. If you configured HWiNFO to report temperatures in Fahrenheit, check the **Show Temperatures in °F** option.
 8. Users with AMD CPUs that do not report per-core temperatures should uncheck the **Show Temperatures Per-Core** option and check the **Override TjMax** option. While newer versions of HWiNFO can report per-core temperatures for some AMD CPUs, many AMD CPUs do not report temperatures on a per-core basis, nor do they report the TjMax value.
 9. If you want to show your CPU fan speed, check the **Show Fan Usage** option.
-   + If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
+   - If known, enter the maximum CPU fan speed in the **Max CPU Fan RPM** textbox; if unknown, enter a low number (e.g., `100`) and All CPU Meter will learn the maximum value over time.
 
 ---
 For more information on the Rainmeter plug-ins, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp) and [SpeedFan](https://docs.rainmeter.net/manual/plugins/speedfan) documentation.<br>

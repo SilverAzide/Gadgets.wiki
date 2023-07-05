@@ -18,7 +18,7 @@ To configure CoreTemp, do the following:
 ### OK, What's Next?
 The configuration of CoreTemp is complete at this point. The final step is to configure your All CPU Meter Gadget.
 
-+ [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-coretemp)
+- [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-coretemp)
 
 ---
 For more information on the Rainmeter plug-in for CoreTemp, see the [CoreTemp](https://docs.rainmeter.net/manual/plugins/coretemp/) documentation.

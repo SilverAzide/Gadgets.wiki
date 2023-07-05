@@ -2,12 +2,12 @@
 Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp or SpeedFan, so read the following instructions carefully.
 
 ### Some Things to Keep in Mind
-+ Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded physical core acts as two "logical cores". If you had an 8-core/16-thread CPU, or 2 4-core/8-thread CPUs, Windows sees these as 16 individual processor cores &mdash; 16 "logical cores" &mdash; in your PC. Some newer processors have hybrid CPUs, with a mix of hyperthreaded performance cores ("p-cores") and single-threaded low-power efficiency cores ("e-cores").
-+ While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; sees "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
-+ AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
-+ On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
-+ HWiNFO may be unable to see fans in newer Dell laptops. Dell uses proprietary fan controllers and does not make this information public, preventing third-party developers from being able to create tools to see them or control their behavior.
-+ Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO, which is why HWiNFO is continually being updated as new hardware comes out.
+- Most computer processors today are _hyperthreaded_, which means each "physical core" can run two "threads" of execution, so each core appears as if it were two cores. In other words, one hyperthreaded physical core acts as two "logical cores". If you had an 8-core/16-thread CPU, or 2 4-core/8-thread CPUs, Windows sees these as 16 individual processor cores &mdash; 16 "logical cores" &mdash; in your PC. Some newer processors have hybrid CPUs, with a mix of hyperthreaded performance cores ("p-cores") and single-threaded low-power efficiency cores ("e-cores").
+- While Windows &mdash; and therefore Rainmeter and the Gadgets &mdash; sees "logical cores", HWiNFO sees "physical cores" (and "physical CPUs" if you have a dual-socket motherboard). You will need to map your physical CPU hardware to the logical cores seen by Windows.
+- AMD hardware is different in several important ways from Intel and nVidia hardware. You will need to pay particular attention to how AMD CPU temperatures are reported, and how AMD GPU memory is handled.
+- On most laptops, the GPU fan is controlled by a sensor on the _motherboard_, not on the GPU itself.
+- HWiNFO may be unable to see fans in newer Dell laptops. Dell uses proprietary fan controllers and does not make this information public, preventing third-party developers from being able to create tools to see them or control their behavior.
+- Your PC may not have all the sensors needed for the Gadgets, or the sensors may have different names that those in this guide. Hardware from different manufactures will appear differently in HWiNFO, which is why HWiNFO is continually being updated as new hardware comes out.
 
 ### Install HWiNFO
 The Gadgets require HWiNFO 7.02 or later. Please note that you **do not** need the HWiNFO Pro edition; the free edition will work fine.
@@ -42,21 +42,30 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    >**NOTE:** To be clear, this tab and this option are in reference to the [HWiNFO Windows Sidebar Gadget](https://www.hwinfo.com/add-ons/), not the Rainmeter-based [Gadgets](https://github.com/SilverAzide/Gadgets#readme). Rainmeter skins can take advantage of HWiNFO's Sidebar Gadget configuration to allow using HWiNFO without the need to use the "Shared Memory Support" feature, and thus not require using the HWiNFO Pro edition of the application.
 9. An "Entry" can be selected for monitoring by selecting the item in the list and checking the **Report value in Gadget** option. (Control-click or shift-click to select multiple entries.)
    Select the following entries (the actual names may differ depending on your hardware):
-   + All `Core Clock` clock frequency entries (one per physical core) from the CPU sensor;
-   + All `Core` temperature entries (one per physical core for Intel CPUs, one per CPU die or per CCD/"chiplet" for AMD CPUs) from the CPU's DTS (Digital Thermal Sensor) sensor;
-   + The `Core 0 Distance to TjMax` temperature entry, if available;
-   + The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or for AMD CPUs if available. Otherwise, select the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
-   + The `CPU` fan RPM entry on the motherboard sensor;
-   + The `GPU Temperature` entry on the GPU sensor(s);
-   + The `GPU Clock` entry on the GPU sensor(s);
-   + The `GPU Memory Clock` entry on the GPU sensor(s);
-   + The `GPU Core Load` (or `GPU Usage`) percentage entry on the GPU sensor(s);
-   + The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
-   + The `GPU Memory Allocated` (or `GPU Memory Usage`) in megabytes entry on the GPU sensor(s);
-   + The `GPU Fan Usage` percentage on the GPU sensor(s) for up to 4 fans per GPU, if available;
-   + The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available, for up to 4 fan sensors per GPU (leave all values blank to disable fan monitoring);
-   + The `GPU Core Voltage` entry or any 6 additional sensor entries per GPU.
-      >**NOTE:** If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable every entry in the list for reporting, as this will noticeably impact your system performance.
+   - All `Core Clock` clock frequency entries (one per physical core) from the CPU sensor;
+   - All `Core` temperature entries (one per physical core for Intel CPUs, one per CPU die or per CCD/"chiplet" for AMD CPUs) from the CPU's DTS (Digital Thermal Sensor) sensor;
+   - The `Core 0 Distance to TjMax` temperature entry, if available;
+   - The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or for AMD CPUs if available. Otherwise, select the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
+   - The `CPU` fan RPM entry on the motherboard sensor;
+   - The `GPU Temperature` entry on the GPU sensor(s);
+   - The `GPU Clock` entry on the GPU sensor(s);
+   - The `GPU Memory Clock` entry on the GPU sensor(s);
+   - The `GPU Core Load` (or `GPU Usage`) percentage entry on the GPU sensor(s);
+   - The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
+   - The `GPU Memory Allocated` (or `GPU Memory Usage`) in megabytes entry on the GPU sensor(s);
+   - The `GPU Fan Usage` percentage on the GPU sensor(s) for up to 4 fans per GPU, if available;
+   - The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available, for up to 4 fan sensors per GPU (leave all values blank to disable fan monitoring);
+   - The `GPU Core Voltage` entry or any 6 additional sensor entries per GPU.
+   
+   If you want to use the **UPS Meter**, select the following entries (the actual names may differ depending on your hardware):
+   - The `AC Power` entry on the UPS sensor (a Yes/No value);
+   - The `Charge Level` percentage entry on the UPS sensor;
+   - The `Estimated Runtime` (in minutes) entry on the UPS sensor;
+   - The `Battery Voltage` entry on the UPS sensor;
+   - The `UPS Load` wattage entry on the UPS sensor;
+   - The `UPS Load` percentage entry on the UPS sensor.
+
+   If you use other skins that use HWiNFO, enable every sensor entry needed by all skins you use. It is not recommended to enable every entry in the list for reporting, as this will noticeably impact your system performance.
 10. As entries are selected for reporting, you may notice they are assigned an **Index** number. This index is the key to mapping your Gadget configuration to the sensor entries in HWiNFO. It is important to note that if you later add or remove entries for reporting, the index values may change and the list of indexes may be reordered. If this occurs, your Gadgets will need to be reconfigured to reference the proper indexes.
 11. Click **OK** on the Sensor Settings dialog.
 12. On the Sensors dialog, click the **Close and Save Changes** button ![Close Button](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Sensor-Settings-Close.png) to minimize the window.
@@ -64,9 +73,10 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
 ### OK, What's Next?
 The configuration of HWiNFO is complete at this point. The final step is to configure your Gadgets to work with your HWiNFO settings.
 
-+ [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-hwinfo)
-+ [HOW TO: Configure the All CPU Meter to show fan usage](./HOW-TO-Configure-the-All-CPU-Meter-to-show-fan-usage#using-hwinfo)
-+ [HOW TO: Configure the GPU Meter](./HOW-TO-Configure-the-GPU-Meter)
+- [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-hwinfo)
+- [HOW TO: Configure the All CPU Meter to show fan usage](./HOW-TO-Configure-the-All-CPU-Meter-to-show-fan-usage#using-hwinfo)
+- [HOW TO: Configure the GPU Meter](./HOW-TO-Configure-the-GPU-Meter)
+- [HOW TO: Configure the UPS Meter](./HOW-TO-Configure-the-UPS-Meter)
 
 ---
 Tips on using HWiNFO with Rainmeter can be found [here](https://docs.rainmeter.net/tips/hwinfo/).<br>
