@@ -48,6 +48,7 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    - The `Core Max` (maximum of all cores) temperature entry for Intel CPUs, or for AMD CPUs if available. Otherwise, select the `CPU(Tdie)` or `CPU (Tctl/Tdie)` entry for AMD CPUs, if available;
    - The `CPU` fan RPM entry on the motherboard sensor;
    - The `GPU Temperature` entry on the GPU sensor(s);
+   - The `GPU Thermal Limit` entry on the GPU sensor(s), if available;
    - The `GPU Clock` entry on the GPU sensor(s);
    - The `GPU Memory Clock` entry on the GPU sensor(s);
    - The `GPU Core Load` (or `GPU Usage`) percentage entry on the GPU sensor(s);
