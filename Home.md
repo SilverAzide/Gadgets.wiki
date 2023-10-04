@@ -24,6 +24,10 @@ Welcome to the Gadgets wiki!
 - [HOW TO: Configure the GPU Meter](./HOW-TO-Configure-the-GPU-Meter)
 - [HOW TO: Configure the GPU Meter to monitor multiple GPUs](./HOW-TO-Configure-the-GPU-Meter-to-monitor-multiple-GPUs)
 
+#### HWiNFO Meter
+![HWiNFO Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/HWiNFO-Meter.png)
+- [HOW TO: Create multiple HWiNFO Meters](./HOW-TO-Create-multiple-HWiNFO-meters)
+
 #### Network Meter (including Wireless Meter)
 ![Network Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Network-Meter.png) ![Network Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Network-Meter.png) ![Wireless Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Wireless-Meter.png)
 - [INFO: Network statistics monitoring in Rainmeter](./INFO-Network-statistics-monitoring#info-network-statistics-monitoring)

@@ -1,4 +1,4 @@
-## HOW TO: Create multiple Chronometers
+## HOW TO: Create multiple HWiNFO Meters
 You can easily configure your Gadgets to show multiple HWiNFO Meters simultaneously. To do this you simply make copies of the `HWiNFO Meter` folder with different names, as follows:
 1. Navigate to your Gadgets installation folder, typically `C:\Users\<username>\Documents\Rainmeter\Skins\Gadgets`.
 2. Create additional `HWiNFO Meter` folders under the `Gadgets` folder; for example, "HWiNFO&nbsp;Meter&nbsp;(Fans)", "HWiNFO&nbsp;Meter&nbsp;(Drive&nbsp;Temps)".
