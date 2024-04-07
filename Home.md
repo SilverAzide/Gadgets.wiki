@@ -29,7 +29,7 @@ Welcome to the Gadgets wiki!
 - [HOW TO: Create multiple HWiNFO Meters](./HOW-TO-Create-multiple-HWiNFO-meters)
 
 #### Network Meter (including Wireless Meter)
-![Network Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Network-Meter.png) ![Network Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Network-Meter.png) ![Wireless Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Wireless-Meter.png)
+![Network Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Network-Meter.png) ![Wireless Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Wireless-Meter.png)
 - [INFO: Network statistics monitoring in Rainmeter](./INFO-Network-statistics-monitoring#info-network-statistics-monitoring)
 - [HOW TO: Configure your Network Meter gadget](./INFO-Network-statistics-monitoring#how-to-configure-your-network-meter-gadget)
 - [HOW TO: Configure the Network Meter to monitor a VPN connection or a virtual network interface](./HOW-TO-Configure-the-Network-Meter-to-monitor-a-VPN-connection-or-a-virtual-network-interface)
