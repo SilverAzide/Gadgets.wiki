@@ -8,7 +8,7 @@ A common problem that can happen from time to time is that the Performance Count
 - The Drives Meter shows 100% utilization for one or more drives, even when they are not being used.
 - The Top Process Meters show no activity.
 
-If any of the symptoms are present, this is a strong indicator that your Performance Counters database is corrupted.
+If any of these symptoms are present, this is a strong indicator that your Performance Counters database is corrupted.
 
 ### Resolution
 Open a Command Prompt or a PowerShell window as an Administator. Enter the following commands, in order:
@@ -26,4 +26,4 @@ You should see `Info: Successfully rebuilt performance counter setting from syst
 
 If either of the `lodctr /R` commands throw an error, enter the command again and it should work the second time.
 
-Once you've entered the above commands, refresh Rainmeter by right-clicking the Rainmeter icon in the system tray and selecting **Refresh all**. If this does not immediately correct the Gadgets, try rebooting your PC.
+Once you've entered the above commands, refresh Rainmeter by right-clicking the Rainmeter icon in the system tray and selecting **Refresh all**. If this does not immediately correct the Gadgets, you will need to reboot your PC.
