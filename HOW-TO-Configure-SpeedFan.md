@@ -1,11 +1,16 @@
+<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable-next-line MD041 -->
 ## HOW TO: Configure SpeedFan
+
 Using SpeedFan with Rainmeter skins requires installing and configuring the SpeedFan monitoring application.
 
 ### Install SpeedFan
+
 1. Download SpeedFan [here](http://www.almico.com/speedfan.php).
 2. Install the application and run it.
 
 ### Configure SpeedFan Settings
+
 SpeedFan's indexes to the temperature and fan values are dependent on your system configuration. Temperature and fan sensor data do not necessarily display in any particular order, which means the plug-in cannot tell the difference between a CPU core temperature and a hard drive temperature. Fortunately, SpeedFan allows manually ordering the temperature and fan sensors, so that items will appear in a predictable order. To configure SpeedFan, do the following:
 
 1. The main SpeedFan screen is the **Readings** tab, which will show your current fan speeds and device temperatures.<br>![SpeedFan Readings](https://github.com/SilverAzide/Gadgets/wiki/Images/SpeedFan.png)
@@ -18,6 +23,7 @@ SpeedFan's indexes to the temperature and fan values are dependent on your syste
 6. Click the **OK** button to save your changes, then **Minimize** the SpeedFan window.
 
 ### OK, What's Next?
+
 The configuration of SpeedFan is complete at this point. The final step is to configure your All CPU Meter Gadget.
 
 - [HOW TO: Configure the All CPU Meter to show core temperatures](./HOW-TO-Configure-the-All-CPU-Meter-to-show-core-temperatures#using-speedfan)

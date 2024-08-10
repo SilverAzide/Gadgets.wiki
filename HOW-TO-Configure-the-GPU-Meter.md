@@ -1,7 +1,11 @@
+<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable-next-line MD041 -->
 ## HOW TO: Configure the GPU Meter
+
 The GPU Meter gadget requires using the HWiNFO monitoring application. HWiNFO **must** be running in the background with the Sensors panel active.
 
-### To configure the GPU Meter, do the following:
+### To configure the GPU Meter, do the following
+
 1. Start HWiNFO if it is not already running. If you have not yet configured HWiNFO, [follow the instructions here](./HOW-TO-Configure-HWiNFO).
 2. From the GPU Meter, click the wrench in the upper right corner to open the GPU Meter Settings.
 3. Click the HWiNFO icon or the **List HWiNFO Indexes** link to display the HWiNFO indexes you selected during the Sensor Settings configuration.
