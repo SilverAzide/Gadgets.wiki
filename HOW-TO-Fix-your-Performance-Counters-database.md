@@ -30,4 +30,4 @@ You should see `Info: Successfully rebuilt performance counter setting from syst
 
 If either of the `lodctr /R` commands throw an error, enter the command again and it should work the second time.
 
-Once you've entered the above commands, refresh Rainmeter by right-clicking the Rainmeter icon in the system tray and selecting **Refresh all**. If this does not immediately correct the Gadgets, you will need to reboot your PC.
+Once you've entered the above commands, refresh Rainmeter by right-clicking the Rainmeter icon in the system tray and selecting **Refresh all**. If this does not immediately correct the Gadgets, you will need to **reboot your PC**.
