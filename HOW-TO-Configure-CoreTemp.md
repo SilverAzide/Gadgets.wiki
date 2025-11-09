@@ -1,4 +1,5 @@
 <!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD059 -->
 <!-- markdownlint-disable-next-line MD041 -->
 ## HOW TO: Configure CoreTemp
 

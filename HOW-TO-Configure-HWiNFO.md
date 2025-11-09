@@ -1,8 +1,9 @@
 <!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD059 -->
 <!-- markdownlint-disable-next-line MD041 -->
 ## HOW TO: Configure HWiNFO
 
-Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp or SpeedFan, so read the following instructions carefully.
+Using HWiNFO with Rainmeter skins requires installing and configuring HWiNFO. No plug-ins are required. Initial HWiNFO configuration is much more complex than CoreTemp, so read the following instructions carefully.
 
 ### Some Things to Keep in Mind
 

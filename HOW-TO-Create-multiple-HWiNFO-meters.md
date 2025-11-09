@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD059 -->
 <!-- markdownlint-disable-next-line MD041 -->
 ## HOW TO: Create multiple HWiNFO Meters
 

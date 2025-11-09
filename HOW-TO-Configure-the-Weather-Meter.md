@@ -21,4 +21,5 @@ To display the weather in your location, the Weather Meter gadget must be config
 :bulb: **Tips:**
 
 - In the Weather Meter, click the weather icon to pop up the 5-Day Forecast.
+- In the Weather Meter, click the temperature to pop up the 12-Hour Forecast.
 - Click the location name to view the current weather radar.  Note that the map will be centered on the region where the observation station is located, nearest to your selected coordinates.

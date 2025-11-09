@@ -70,7 +70,6 @@ Welcome to the Gadgets wiki!
 
 - [HOW TO: Configure CoreTemp](./HOW-TO-Configure-CoreTemp)
 - [HOW TO: Configure HWiNFO](./HOW-TO-Configure-HWiNFO)
-- [HOW TO: Configure SpeedFan](./HOW-TO-Configure-SpeedFan)
 
 #### Common Problems
 
