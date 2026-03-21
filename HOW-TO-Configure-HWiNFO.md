@@ -61,7 +61,8 @@ After configuring the HWiNFO settings, the next step is to configure the Sensor 
    - The `GPU Memory Clock` entry on the GPU sensor(s);
    - The `GPU Core Load` (or `GPU Usage`) percentage entry on the GPU sensor(s);
    - The `GPU Memory Usage` percentage entry on the GPU sensor(s), if available;
-   - The `GPU Memory Allocated` (or `GPU Memory Usage`) in megabytes entry on the GPU sensor(s);
+   - The `GPU Memory Allocated` (or `GPU Memory Usage`) entry in megabytes on the GPU sensor(s);
+   - The `GPU Memory Available` entry in megabytes on the GPU sensor(s), if available;
    - The `GPU Fan Usage` percentage on the GPU sensor(s) for up to 4 fans per GPU, if available;
    - The `GPU` fan RPM entry on the GPU sensor(s) or on the _motherboard_ sensor, whichever is available, for up to 4 fan sensors per GPU (leave all values blank to disable fan monitoring);
    - The `GPU Core Voltage` entry or any 6 additional sensor entries per GPU.
