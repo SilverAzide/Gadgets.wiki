@@ -21,7 +21,7 @@ There are two ways to configure your Network gadgets. Your first option is to mo
 
 1. Open the **Network Meter Settings** by clicking the wrench icon in the upper right corner of any Network Meter gadget.
 2. In the **Ethernet Interface #1** text box, enter the full name of your Ethernet adapter.
-   - If you don't know the name, click the gear icon to try automatic configuration (requires Windows 8 or later). This will automatically select the first Ethernet adapter found on your system.
+   - If you don't know the name, click the gear icon to try automatic configuration. This will automatically select the first Ethernet adapter found on your system.
    - Or, select the **List my network adapters** option to list all physical or active adapters on your system, and copy the name of your Ethernet adapter from the list.
 3. If needed, in the **Ethernet Interface #2** text box enter the full name of your second Ethernet adapter (if available), or click the gear icon to select it automatically.
 4. If needed, in the **Ethernet Interface #3** text box enter the full name of your third Ethernet adapter (if available), or click the gear icon to select it automatically.
@@ -32,6 +32,6 @@ There are two ways to configure your Network gadgets. Your first option is to mo
 You will need to reconfigure your network interface settings if you ever rename a network adapter or install a new one.
 
 ---
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable-next-line MD033 -->
 :bulb: **TIP:**<br>
 To reset your "Current" or "Total" values in the Network Meter, click the corresponding blue **Refresh** button.

@@ -11,11 +11,15 @@ There are two ways to manually configure the locale for your Weather Meter gadge
 
 1. Right-click the Weather Meter gadget.
 2. From the **Custom skin actions** menu, select the language you want to use. Select **Automatic (Default)** to have the Weather Meter use your Windows locale and to restore default behavior.<br>![Weather Meter](https://github.com/SilverAzide/Gadgets/wiki/Images/Weather-Meter-Custom-Actions.png)
+3. For locales that use the metric system, if you prefer wind speed to be shown in metric SI units (`m/s` instead of `km/h`), then:
+   - Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
+   - Check the **Use Metric SI Units** option.
 
 ### To manually configure the Weather Meter for custom languages or custom time and date formatting, do the following
 
 1. Open the Settings for the Weather Meter by clicking the wrench icon in the upper right corner.
 2. Uncheck the **Use Windows Regional Settings** option.
+   - Check the **Use Metric SI Units** option if you prefer to see wind speeds in `m/s` instead of `km/h`. This setting only applies to locales using the metric system.
 3. Navigate to your Gadgets Resources folder, typically `C:\Users\<username>\Documents\Rainmeter\Skins\Gadgets\@Resources`.
 4. Use Notepad or your preferred text editor to open the `WeatherVariables.inc` file.
 5. Change the `LocaleName` variable to any valid Windows locale (language tag) supported by Weather.com. The list of tags can be found [here](./INFO-Language-Tags-Supported-by-Weather.com). The complete list of tags supported by Windows can be found [here](https://msdn.microsoft.com/en-us/library/cc233982.aspx).
